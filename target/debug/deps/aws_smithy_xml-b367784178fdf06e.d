@@ -1,0 +1,9 @@
+/Users/cedricziel/private/code/heraclitus-repo/target/debug/deps/aws_smithy_xml-b367784178fdf06e.d: /Users/cedricziel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/aws-smithy-xml-0.60.11/src/lib.rs /Users/cedricziel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/aws-smithy-xml-0.60.11/src/decode.rs /Users/cedricziel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/aws-smithy-xml-0.60.11/src/encode.rs /Users/cedricziel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/aws-smithy-xml-0.60.11/src/escape.rs /Users/cedricziel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/aws-smithy-xml-0.60.11/src/unescape.rs
+
+/Users/cedricziel/private/code/heraclitus-repo/target/debug/deps/libaws_smithy_xml-b367784178fdf06e.rmeta: /Users/cedricziel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/aws-smithy-xml-0.60.11/src/lib.rs /Users/cedricziel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/aws-smithy-xml-0.60.11/src/decode.rs /Users/cedricziel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/aws-smithy-xml-0.60.11/src/encode.rs /Users/cedricziel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/aws-smithy-xml-0.60.11/src/escape.rs /Users/cedricziel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/aws-smithy-xml-0.60.11/src/unescape.rs
+
+/Users/cedricziel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/aws-smithy-xml-0.60.11/src/lib.rs:
+/Users/cedricziel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/aws-smithy-xml-0.60.11/src/decode.rs:
+/Users/cedricziel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/aws-smithy-xml-0.60.11/src/encode.rs:
+/Users/cedricziel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/aws-smithy-xml-0.60.11/src/escape.rs:
+/Users/cedricziel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/aws-smithy-xml-0.60.11/src/unescape.rs:

@@ -1,0 +1,13 @@
+/Users/cedricziel/private/code/heraclitus-repo/target/debug/build/rdkafka-sys-016d43f03c767273/out/lib/cmake/RdKafka/RdKafkaConfig.cmake
+/Users/cedricziel/private/code/heraclitus-repo/target/debug/build/rdkafka-sys-016d43f03c767273/out/lib/cmake/RdKafka/RdKafkaConfigVersion.cmake
+/Users/cedricziel/private/code/heraclitus-repo/target/debug/build/rdkafka-sys-016d43f03c767273/out/lib/cmake/RdKafka/FindLZ4.cmake
+/Users/cedricziel/private/code/heraclitus-repo/target/debug/build/rdkafka-sys-016d43f03c767273/out/lib/cmake/RdKafka/RdKafkaTargets.cmake
+/Users/cedricziel/private/code/heraclitus-repo/target/debug/build/rdkafka-sys-016d43f03c767273/out/lib/cmake/RdKafka/RdKafkaTargets-debug.cmake
+/Users/cedricziel/private/code/heraclitus-repo/target/debug/build/rdkafka-sys-016d43f03c767273/out/share/licenses/librdkafka/LICENSES.txt
+/Users/cedricziel/private/code/heraclitus-repo/target/debug/build/rdkafka-sys-016d43f03c767273/out/lib/pkgconfig/rdkafka-static.pc
+/Users/cedricziel/private/code/heraclitus-repo/target/debug/build/rdkafka-sys-016d43f03c767273/out/lib/librdkafka.a
+/Users/cedricziel/private/code/heraclitus-repo/target/debug/build/rdkafka-sys-016d43f03c767273/out/include/librdkafka/rdkafka.h
+/Users/cedricziel/private/code/heraclitus-repo/target/debug/build/rdkafka-sys-016d43f03c767273/out/include/librdkafka/rdkafka_mock.h
+/Users/cedricziel/private/code/heraclitus-repo/target/debug/build/rdkafka-sys-016d43f03c767273/out/lib/pkgconfig/rdkafka++-static.pc
+/Users/cedricziel/private/code/heraclitus-repo/target/debug/build/rdkafka-sys-016d43f03c767273/out/lib/librdkafka++.a
+/Users/cedricziel/private/code/heraclitus-repo/target/debug/build/rdkafka-sys-016d43f03c767273/out/include/librdkafka/rdkafkacpp.h
